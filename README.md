@@ -4,7 +4,8 @@ Accept payments via FreeKassa.ru ([freekassa.ru](https://freekassa.ru/)) using t
 
 - receive payments, adding just the two callbacks
 
-#### Laravel >= 11.*, PHP >= 8.2
+#### Laravel >= 12.*, PHP >= 8.2
+> To use the package for Laravel 11.* use the [4.x](https://github.com/Weishaypt/laravel-freekassa-ru/tree/4.x) branch
 >
 > To use the package for Laravel 10.* use the [2.x](https://github.com/MagicByteTeam/laravel-freekassa-ru/tree/3.x) branch
 > 

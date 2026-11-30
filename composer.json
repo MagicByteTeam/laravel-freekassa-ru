@@ -10,7 +10,7 @@
     ],
     "require": {
         "php": ">=8.2",
-        "laravel/framework": "11.*"
+        "laravel/framework": "12.*"
     },
     "autoload": {
         "psr-4": {
